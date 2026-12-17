@@ -3,12 +3,8 @@
   "client_name": "DeepSeek Harness (local)",
   "client_uri": "https://disassassin.github.io/dsh-oauth-client/",
   "redirect_uris": [
-    "http://127.0.0.1:33615/mcp/oauth/callback/24efcd54788dbd55d8ed85f4b5c04f7f161ef5f81b54a75fa82b6da2055589e5",
-    "http://127.0.0.1:37000/mcp/oauth/callback/24efcd54788dbd55d8ed85f4b5c04f7f161ef5f81b54a75fa82b6da2055589e5",
-    "http://127.0.0.1:43187/mcp/oauth/callback/24efcd54788dbd55d8ed85f4b5c04f7f161ef5f81b54a75fa82b6da2055589e5",
-    "http://localhost:33615/mcp/oauth/callback/24efcd54788dbd55d8ed85f4b5c04f7f161ef5f81b54a75fa82b6da2055589e5",
-    "http://localhost:37000/mcp/oauth/callback/24efcd54788dbd55d8ed85f4b5c04f7f161ef5f81b54a75fa82b6da2055589e5",
-    "http://localhost:43187/mcp/oauth/callback/24efcd54788dbd55d8ed85f4b5c04f7f161ef5f81b54a75fa82b6da2055589e5"
+    "http://127.0.0.1/mcp/oauth/callback/24efcd54788dbd55d8ed85f4b5c04f7f161ef5f81b54a75fa82b6da2055589e5",
+    "http://localhost/mcp/oauth/callback/24efcd54788dbd55d8ed85f4b5c04f7f161ef5f81b54a75fa82b6da2055589e5"
   ],
   "grant_types": [
     "authorization_code",
